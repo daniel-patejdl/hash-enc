@@ -1,0 +1,17 @@
+# Environments
+.venv/
+
+# Build artifacts (PyInstaller / Packaging)
+build/
+dist/
+
+# Editor settings
+.vscode/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# OS files
+.DS_Store
+Thumbs.db
