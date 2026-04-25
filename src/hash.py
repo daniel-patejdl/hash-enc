@@ -1,3 +1,6 @@
+# Copyright (c) 2026 Daniel Patejdl
+# SPDX-License-Identifier: MIT
+
 import hashlib
 import zlib
 from collections.abc import Buffer

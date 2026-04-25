@@ -1,4 +1,5 @@
-# encoder
+# hash-enc
+![License: MIT](https://shields.io)
 
 A small Python library for generating cryptographic hashes and Base64-encoded output from binary data, bundled with a desktop GUI for quick file inspection.
 
@@ -41,3 +42,6 @@ python src/main.py
 pyinstaller main.spec
 dist/main.exe
 ```
+
+## License
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
